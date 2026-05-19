@@ -4,6 +4,23 @@ Pre-call GTM command center for founder-led account research, ICP scoring, outre
 
 <!-- FOUNDER_OS_STANDARD_README -->
 
+## Start here
+
+| Reader | Open first | Why | CTA |
+| --- | --- | --- | --- |
+| Founder | `docs/demo_output/gtm_brief.md` | Review account research and call prep before a sales conversation. | Pick the accounts worth founder time. |
+| GTM operator | `docs/demo_output/draft_queue.csv` | Inspect human-reviewable outbound drafts and next actions. | Approve, rewrite, or reject drafts before sending. |
+| Technical operator | `README.md#quick-start` | Run the offline demo path without connecting providers. | Generate demo outputs, then inspect the CSV queues. |
+| Hiring manager | `docs/demo_output/recommendations.json` | See how account context becomes structured GTM recommendations. | Compare the JSON with the GTM brief. |
+
+## Use this instead of adjacent repos when
+
+| If the operating problem is... | Use this repo | Use the adjacent repo instead when... |
+| --- | --- | --- |
+| Account research, ICP scoring, outreach draft review, or call prep is the problem | Yes | Use `founder-led-sales-call-os` after the call to extract objections, deal risk, and sales learning. |
+| Founder follow-up needs a relationship tracker | Not alone | Use `founder-outreach-tracker` after target accounts become relationships. |
+| GTM workflow automation is the decision | No | Use `founder-ai-workflow-roi-os` to decide whether research, routing, or follow-up should be automated, hired for, or kept manual. |
+
 ## Output preview
 
 The included demo output shows:
