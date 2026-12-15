@@ -77,7 +77,7 @@ python -m gtm_command_center run \
 Outputs:
 
 - `linkedin_dm_queue.csv`: manual LinkedIn connection note, DM, follow-up, checklist
-- `founder_outreach_tracker_import.csv`: import-ready rows for `founder-outreach-tracker`
+- `founder_outreach_tracker_import.csv`: rows for a compatible CRM or spreadsheet
 - `draft_queue.csv`: full account scoring and outreach detail
 - `gtm_brief.md`: human-readable review brief
 - `gtm_report.html`: browser-friendly review report
@@ -106,7 +106,7 @@ After the founder accepts or if DMs are open, send the generated DM only if it p
 
 ### 6. Track follow-ups
 
-Import `founder_outreach_tracker_import.csv` into the `founder-outreach-tracker` sheet.
+Import `founder_outreach_tracker_import.csv` into a spreadsheet or CRM after matching its columns to your tracker.
 
 After you manually send a DM, update:
 

@@ -1,5 +1,9 @@
 # AI GTM Command Center
 
+> **Maintenance status**
+>
+> Active maintenance has ended. The offline account research and draft review examples remain available. The [Streamlit review screen](https://github.com/shubham1502-hue/ai-gtm-command-center/issues/2) and [test for missing contact details](https://github.com/shubham1502-hue/ai-gtm-command-center/issues/9) remain unfinished. Neither issue is being marked complete.
+
 Pre-call GTM command center for founder-led account research, ICP scoring, outreach drafts, and call prep.
 
 <!-- FOUNDER_OS_STANDARD_README -->
@@ -17,8 +21,8 @@ Pre-call GTM command center for founder-led account research, ICP scoring, outre
 
 | If the operating problem is... | Use this repo | Use the adjacent repo instead when... |
 | --- | --- | --- |
-| Account research, ICP scoring, outreach draft review, or call prep is the problem | Yes | Use `founder-led-sales-call-os` after the call to extract objections, deal risk, and sales learning. |
-| Founder follow-up needs a relationship tracker | Not alone | Use `founder-outreach-tracker` after target accounts become relationships. |
+| Account research, ICP scoring, outreach draft review, or call prep is the problem | Yes | Record objections, deal risks and next steps after the call. |
+| Founder follow-up needs a relationship tracker | Not alone | Import approved rows into your CRM and assign a follow-up owner. |
 | GTM workflow automation is the decision | No | Use `founder-ai-workflow-roi-os` to decide whether research, routing, or follow-up should be automated, hired for, or kept manual. |
 
 ## Output preview
@@ -210,7 +214,7 @@ This project runs independently. Define the target customer and qualification cr
 
 This is not an outreach spam generator. It is a founder-controlled GTM workflow for preparing better conversations and tracking the next action.
 
-## Roadmap
+## Historical roadmap
 
 - HubSpot, Pipedrive, and Attio sync
 - Google Sheets two-way updates
@@ -218,9 +222,9 @@ This is not an outreach spam generator. It is a founder-controlled GTM workflow 
 - Slack review queue
 - weekly GTM review integration
 
-## Contributing
+## Contributions
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) if present. Practical improvements are welcome when they make the workflow easier to fork, run, or adapt.
+Thank you to everyone who contributed. The commit history and past reviews preserve that work. Please use a fork for further development.
 
 ## License
 
