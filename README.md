@@ -202,45 +202,9 @@ Customize these before using the repo for a real company:
 - Google Sheets sync
 - CRM import columns
 
-## Standalone or integrated
+## Operating context and handoff
 
-Standalone:
-Use this repo by itself if you only need pre-call GTM research, account prioritization, outreach drafts, or call prep. Fork it, replace the sample input, run the workflow or copy the templates, and use the main output in your next founder review.
-
-Integrated:
-Use this repo with the Founder OS ecosystem if you want to connect it to adjacent operating workflows.
-
-- Use before founder-led sales calls.
-- Send actual sales call notes into [founder-led-sales-call-os](https://github.com/shubham1502-hue/founder-led-sales-call-os).
-- Track follow-ups in [founder-outreach-tracker](https://github.com/shubham1502-hue/founder-outreach-tracker).
-- Feed GTM learnings into [founder-os-revenue-engine](https://github.com/shubham1502-hue/founder-os-revenue-engine).
-
-## Lifecycle handoff
-
-Before:
-
-- [founder-os](https://github.com/shubham1502-hue/founder-os) for the operating map and module choice.
-- [startup-metrics-playbook](https://github.com/shubham1502-hue/startup-metrics-playbook) when ICP and funnel metrics need clearer definitions.
-
-This repo produces:
-
-- Account briefs
-- ICP scores
-- Outreach drafts
-- Call prep notes
-- Tracker-ready GTM exports
-
-After:
-
-- [founder-led-sales-call-os](https://github.com/shubham1502-hue/founder-led-sales-call-os) for call learning and deal rescue.
-- [founder-outreach-tracker](https://github.com/shubham1502-hue/founder-outreach-tracker) for founder follow-up cadence.
-- [founder-os-revenue-engine](https://github.com/shubham1502-hue/founder-os-revenue-engine) for revenue leakage diagnosis.
-
-## Where this fits in the Founder OS
-
-`ai-gtm-command-center` sits before `founder-led-sales-call-os`. Use it for pre-call research and outreach. Use `founder-led-sales-call-os` after calls. Connect both to `founder-outreach-tracker` and `founder-os-revenue-engine` for follow-up and revenue diagnosis.
-
-If repeated account research or call prep reveals product gaps, competitor objections, or missing proof points, use [Founder Product Feedback Roadmap OS](https://github.com/shubham1502-hue/founder-product-feedback-roadmap-os) to decide whether the signal should become roadmap work, validation, sales narrative, support/documentation, or rejection.
+This project runs independently. Define the target customer and qualification criteria, prepare account briefs from authorized sources, and record actual outreach and call outcomes in the team's CRM. Route recurring objections and product gaps to the relevant owner. For complementary funnel analysis see [Revenue Engine](https://github.com/shubham1502-hue/founder-os-revenue-engine).
 
 ## Why this matters
 
@@ -344,7 +308,7 @@ It is intentionally draft-only. I do not want this to be a spam bot. I want it t
 
 ## After the sales call
 
-Use AI GTM Command Center before calls to research accounts, prepare outreach, and build founder-call briefs. After calls, use [Founder-Led Sales Call OS](https://github.com/shubham1502-hue/founder-led-sales-call-os) to extract objections, deal risks, follow-up priorities, and narrative experiments from actual sales conversations.
+Use AI GTM Command Center before calls to research accounts, prepare outreach, and build founder-call briefs. After calls, review actual call notes to extract objections, deal risks, follow-up priorities, and narrative experiments from actual sales conversations.
 
 If GTM work is becoming repetitive or ops-heavy, use [Founder AI Workflow ROI OS](https://github.com/shubham1502-hue/founder-ai-workflow-roi-os) to decide which research, follow-up, CRM hygiene, or reporting workflows are worth automating.
 
@@ -480,7 +444,7 @@ This repo now supports a LinkedIn-safe founder research workflow:
 2. Run the command center to score accounts and draft outreach.
 3. Open `linkedin_dm_queue.csv` to review connection notes, first DMs, follow-ups, and the manual research checklist.
 4. Manually open LinkedIn, validate the founder's current context, edit the draft, and send yourself.
-5. Import `founder_outreach_tracker_import.csv` into [founder-outreach-tracker](https://github.com/shubham1502-hue/founder-outreach-tracker) after sending so follow-ups do not slip.
+5. Import `founder_outreach_tracker_import.csv` into your approved follow-up tracker using compatible fields after sending so follow-ups do not slip.
 
 Full workflow: [docs/founder_linkedin_dm_workflow.md](docs/founder_linkedin_dm_workflow.md)
 
